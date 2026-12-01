@@ -140,9 +140,9 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 <!-- START_SECTION:server_tip -->
 <div align="center">
     
-**List Listening Ports**
+**Find Largest Directories**
     
-> _Use `ss -lntp` instead of the deprecated netstat._
+> _Use `du -sh * | sort -hr` to locate storage hogs._
 
 </div>
 <!-- END_SECTION:server_tip -->
