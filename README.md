@@ -154,9 +154,9 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 
 ### 🌦️ Weather in Me
 ##### (Updated approximately every less than 1 to more than 5 hours)*
-##### 🟢 Latest: Jumat, 4 Desember 2026 04:35:42  
-##### 🟡 Previous: Kamis, 3 Desember 2026 06:17:38  
-##### ⏱️ Update Gap: 22 Jam 18 Menit 4 Detik lalu<br><br>
+##### 🟢 Latest: Jumat, 4 Desember 2026 05:12:21  
+##### 🟡 Previous: Jumat, 4 Desember 2026 04:35:42  
+##### ⏱️ Update Gap: 36 Menit 39 Detik lalu<br><br>
 
 *It's up to Github Cron Job and Open Meteo API's calls to take, and its wild ngl. Sometimes Open Meteo give error 443, sometimes no Github Cron Job available 💀
 
@@ -167,7 +167,7 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 
 🌡️ Temperature: 21.6°C  (🌤️ Cool (adem, cocok buat rebahan produktif))<br>
 🌡 Feels Like: 25.2°C (😌 Nyaman kayak kipas angin malam)<br>
-🌧 Chance of Rain: 12% (☀️ Santai, langit lagi baik hati)<br>
+🌧 Chance of Rain: 8% (☀️ Santai, langit lagi baik hati)<br>
 💨 Wind Speed: 4.4 km/h  (🍃 Calm (diam total, kayak WiFi pas ujian 😐))<br>
 
 ━━━━━━━━━━━━━━━━━━
@@ -205,26 +205,26 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 ### 🌍 Environment
 
 ☁️ Cloud Cover: 99%  
-🌡 Pressure: 1012.3 hPa (⚖️ Normal (aman terkendali))<br>
+🌡 Pressure: 1012.4 hPa (⚖️ Normal (aman terkendali))<br>
 ☔ Precipitation: 0.0 mm  (☀️ No Rain (kering total, AC alam aktif 🔥))<br>
 🌧️ Rain Hours: 0.0 h
 
-💧 Humidity: 96% (💦 Lembab brutal (baju kering aja bisa terasa basah 😭))<br>
-🌱 Soil Temp: 23.0°C
+💧 Humidity: 94% (💦 Lembab brutal (baju kering aja bisa terasa basah 😭))<br>
+🌱 Soil Temp: 22.9°C
 
-😷 Air Quality Index: 116 (😐 Kurang sehat (paru-paru kerja lembur))<br>
-🌫️ PM2.5: 63.6<br>
-🌫️ PM10: 65.0<br>
+😷 Air Quality Index: 117 (😐 Kurang sehat (paru-paru kerja lembur))<br>
+🌫️ PM2.5: 67.5<br>
+🌫️ PM10: 68.7<br>
 
-💨 Wind Gust: 9.4 km/h (😴 Tenang, angin lagi cuti)<br>
-🧭 Wind Direction: 277° (Barat)<br>
+💨 Wind Gust: 9.7 km/h (😴 Tenang, angin lagi cuti)<br>
+🧭 Wind Direction: 279° (Barat)<br>
 ☀️ UV: 🟢 Safe UV (aman lah, kayak zona nyaman 😌)  
 🌗 Time: 🌙 Night
 
 🌅 Sunrise: 05:02  
 🌇 Sunset: 17:36
 
-👀 Visibility: 2660.0 m  (Moderate (agak gakelihatan, kayak mood Senin 😩))<br>
+👀 Visibility: 1140.0 m  (Poor (tidor pun sodap ni 💤))<br>
 🔻 Min: 360.0 m  
 🔺 Max: 40660.0 m
 
