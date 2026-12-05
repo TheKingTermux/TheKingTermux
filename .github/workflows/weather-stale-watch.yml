@@ -25,7 +25,7 @@ jobs:
 
       - name: Check weather_latest_update age
         id: check
-        run: python .github/scripts/check_weather_age.py
+        run: python check_weather_age.py
 
       - name: Create GitHub App token
         if: steps.check.outputs.stale == 'true'
