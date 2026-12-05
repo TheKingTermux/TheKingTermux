@@ -5,7 +5,7 @@ on:
   repository_dispatch:
     types: [retry-update-weather-443]
   schedule:
-  - cron: '*/30 * * * *'
+  - cron: '*/15 * * * *'
 
 jobs:
   update-weather:
