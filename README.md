@@ -140,9 +140,9 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 <!-- START_SECTION:server_tip -->
 <div align="center">
     
-**Limit Root Access**
+**Verify Time Synchronization**
     
-> _Prefer `sudo` over `direct root` logins for accountability._
+> _Use `timedatectl status` to check NTP synchronization._
 
 </div>
 <!-- END_SECTION:server_tip -->
