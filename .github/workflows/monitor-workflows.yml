@@ -10,6 +10,7 @@ on:
       - "Monitor Pull Requests"
       - "Monitor Issues"
       - "Update Activity Graph"
+      - "Weather Stale Watch"
     types:
       - completed
 
