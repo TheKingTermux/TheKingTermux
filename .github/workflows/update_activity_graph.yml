@@ -24,7 +24,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit and Push changes
-        uses: EndBug/add-and-commit@v9
+        uses: EndBug/add-and-commit@v11.0.0
         with:
           author_name: TheKingTermux
           author_email: 50316075+TheKingTermux@users.noreply.github.com
