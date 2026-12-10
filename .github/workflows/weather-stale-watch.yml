@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   check-weather-age:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
