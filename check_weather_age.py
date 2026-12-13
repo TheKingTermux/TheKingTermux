@@ -1,3 +1,6 @@
+#!/usr/bin/env python3
+"""Check whether status.json's weather_latest_update is older than five hours."""
+
 import json
 import os
 import sys
@@ -7,22 +10,44 @@ from zoneinfo import ZoneInfo
 
 
 def main() -> int:
-    status_path = Path("status.json")
+    # Resolve status.json relative to this script, not the runner's current directory.
+    repo_root = Path(__file__).resolve().parent
+    status_path = repo_root / "status.json"
+
+    print(f"Working directory: {Path.cwd()}")
+    print(f"Script location:   {Path(__file__).resolve()}")
+    print(f"Reading status:    {status_path}")
+
     if not status_path.is_file():
-        print("::error::status.json tidak ditemukan di root repository.")
+        print(f"::error::status.json tidak ditemukan: {status_path}")
         return 1
 
     try:
-        status = json.loads(status_path.read_text(encoding="utf-8"))
-        raw = status["weather_latest_update"]
+        status = json.loads(status_path.read_text(encoding="utf-8-sig"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"::error::Gagal membaca status.json: {exc}")
+        return 1
+
+    if not isinstance(status, dict):
+        print(f"::error::Isi status.json bukan object JSON; tipe terbaca: {type(status).__name__}")
+        return 1
+
+    if "weather_latest_update" not in status:
+        print(f"::error::Key weather_latest_update tidak ada di {status_path}")
+        print(f"Keys yang terbaca: {list(status.keys())}")
+        return 1
+
+    raw = status["weather_latest_update"]
+    if not isinstance(raw, str):
+        print(f"::error::weather_latest_update harus berupa string, tetapi terbaca {type(raw).__name__}")
+        return 1
+
+    try:
         updated_at = datetime.strptime(raw, "%d-%m-%Y %H:%M:%S").replace(
             tzinfo=ZoneInfo("Asia/Jakarta")
         )
-    except KeyError:
-        print("::error::Key weather_latest_update tidak ada di status.json.")
-        return 1
-    except (ValueError, json.JSONDecodeError) as exc:
-        print(f"::error::weather_latest_update tidak valid: {exc}")
+    except ValueError as exc:
+        print(f"::error::Format weather_latest_update tidak valid ({raw!r}): {exc}")
         return 1
 
     now = datetime.now(ZoneInfo("Asia/Jakarta"))
