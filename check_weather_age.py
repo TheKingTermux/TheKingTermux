@@ -4,9 +4,8 @@
 import json
 import os
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 
 def main() -> int:
@@ -43,14 +42,14 @@ def main() -> int:
         return 1
 
     try:
-        updated_at = datetime.strptime(raw, "%d-%m-%Y %H:%M:%S").replace(
-            tzinfo=ZoneInfo("Asia/Jakarta")
-        )
+        # WIB is UTC+7 year-round; fixed offset avoids Windows' optional tzdata dependency.
+        wib = timezone(timedelta(hours=7), name="WIB")
+        updated_at = datetime.strptime(raw, "%d-%m-%Y %H:%M:%S").replace(tzinfo=wib)
     except ValueError as exc:
         print(f"::error::Format weather_latest_update tidak valid ({raw!r}): {exc}")
         return 1
 
-    now = datetime.now(ZoneInfo("Asia/Jakarta"))
+    now = datetime.now(wib)
     age = now - updated_at
     stale = age > timedelta(hours=5)
 
