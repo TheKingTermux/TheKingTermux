@@ -154,27 +154,27 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 
 ### 🌦️ Weather in Me
 ##### (Updated approximately every less than 1 to more than 5 hours)*
-##### 🟢 Latest: Minggu, 13 Desember 2026 12:32:53  
-##### 🟡 Previous: Sabtu, 12 Desember 2026 23:32:16  
-##### ⏱️ Update Gap: 13 Jam 37 Detik lalu<br><br>
+##### 🟢 Latest: Minggu, 13 Desember 2026 13:39:10  
+##### 🟡 Previous: Minggu, 13 Desember 2026 12:32:53  
+##### ⏱️ Update Gap: 1 Jam 6 Menit 17 Detik lalu<br><br>
 
 *It's up to Github Cron Job and Open Meteo API's calls to take, and its wild ngl. Sometimes Open Meteo give error 443, sometimes no Github Cron Job available 💀
 
 ━━━━━━━━━━━━━━━━━━
 ### 📍 Current
 
-**🌍 Unknown**
+**🌦️ Light Drizzle**
 
-🌡️ Temperature: 28.5°C  (😌 Warm (enak sih, manusiawi banget))<br>
-🌡 Feels Like: 32.7°C (🌞 Panas santai tapi mulai lengket)<br>
-🌧 Chance of Rain: 97% (🌧️ Fix basah (payung? udah gak cukup, butuh kapal 😭))<br>
-💨 Wind Speed: 8.5 km/h  (🍃 Light Wind (cuma lewat doang, gak niat))<br>
+🌡️ Temperature: 27.2°C  (😌 Warm (enak sih, manusiawi banget))<br>
+🌡 Feels Like: 31.2°C (🌞 Panas santai tapi mulai lengket)<br>
+🌧 Chance of Rain: 99% (🌧️ Fix basah (payung? udah gak cukup, butuh kapal 😭))<br>
+💨 Wind Speed: 5.0 km/h  (🍃 Calm (diam total, kayak WiFi pas ujian 😐))<br>
 
 ━━━━━━━━━━━━━━━━━━
 
 ### ⏳ Forecast (Next 5 Hours)
 
-🕐 13:00<br>🌍 Unknown<br>🌡️ 27.8°C • 🌧️ 98% • 💨 6.2 km/h<br><br>🕑 14:00<br>🌦️ Light Drizzle<br>🌡️ 26.5°C • 🌧️ 100% • 💨 3.9 km/h<br><br>🕒 15:00<br>🌍 Unknown<br>🌡️ 25.4°C • 🌧️ 100% • 💨 4.4 km/h<br><br>🕓 16:00<br>🌍 Unknown<br>🌡️ 24.3°C • 🌧️ 100% • 💨 4.1 km/h<br><br>🕔 17:00<br>🌍 Unknown<br>🌡️ 24.3°C • 🌧️ 98% • 💨 2.5 km/h<br><br>
+🕑 14:00<br>🌦️ Light Drizzle<br>🌡️ 26.5°C • 🌧️ 100% • 💨 3.9 km/h<br><br>🕒 15:00<br>🌍 Unknown<br>🌡️ 25.4°C • 🌧️ 100% • 💨 4.4 km/h<br><br>🕓 16:00<br>🌍 Unknown<br>🌡️ 24.3°C • 🌧️ 100% • 💨 4.1 km/h<br><br>🕔 17:00<br>🌍 Unknown<br>🌡️ 24.3°C • 🌧️ 98% • 💨 2.5 km/h<br><br>🕕 18:00<br>🌦️ Light Drizzle<br>🌡️ 24.1°C • 🌧️ 93% • 💨 2.1 km/h<br><br>
 
 ━━━━━━━━━━━━━━━━━━
 
@@ -204,27 +204,27 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 
 ### 🌍 Environment
 
-☁️ Cloud Cover: 94%  
-🌡 Pressure: 1010.1 hPa (⚖️ Normal (aman terkendali))<br>
-☔ Precipitation: 0.18 mm  (🌦️ Light Rain (gerimis santai, romantis dikit 😌))<br>
+☁️ Cloud Cover: 98%  
+🌡 Pressure: 1009.7 hPa (⚖️ Normal (aman terkendali))<br>
+☔ Precipitation: 0.1 mm  (🌦️ Light Rain (gerimis santai, romantis dikit 😌))<br>
 🌧️ Rain Hours: 8.0 h
 
-💧 Humidity: 65% (🙂 Cukup lembab (masih nyaman buat aktivitas))<br>
-🌱 Soil Temp: 32.8°C
+💧 Humidity: 72% (😓 Lembab (keringat mulai gampang keluar))<br>
+🌱 Soil Temp: 32.1°C
 
 😷 Air Quality Index: 135 (😐 Kurang sehat (paru-paru kerja lembur))<br>
-🌫️ PM2.5: 19.5<br>
-🌫️ PM10: 19.9<br>
+🌫️ PM2.5: 20.1<br>
+🌫️ PM10: 20.5<br>
 
-💨 Wind Gust: 33.5 km/h (🍃 Lumayan nendang)<br>
-🧭 Wind Direction: 90° (Timur)<br>
+💨 Wind Gust: 29.5 km/h (🍃 Lumayan nendang)<br>
+🧭 Wind Direction: 69° (Timur)<br>
 ☀️ UV: ⚠️ High UV (panasnya mulai toxic dikit)  
 🌗 Time: 🌞 Day
 
 🌅 Sunrise: 05:05  
 🌇 Sunset: 17:40
 
-👀 Visibility: 7040.0 m  (Good (masih oke lah, gak blur-blur amat))<br>
+👀 Visibility: 7060.0 m  (Good (masih oke lah, gak blur-blur amat))<br>
 🔻 Min: 440.0 m  
 🔺 Max: 31000.0 m
 
