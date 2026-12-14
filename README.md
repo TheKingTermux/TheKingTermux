@@ -140,9 +140,9 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 <!-- START_SECTION:server_tip -->
 <div align="center">
     
-**Monitor Login Sessions**
+**Check Open Files**
     
-> _Use `who` or `w` to view active users._
+> _Use `lsof` to see which files are currently opened by processes._
 
 </div>
 <!-- END_SECTION:server_tip -->
