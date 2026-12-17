@@ -1,6 +1,8 @@
 name: Metrics
+
 on:
-  schedule: [{cron: "0 1 * * *"}]
+  schedule:
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 jobs:
@@ -8,18 +10,19 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - uses: lowlighter/metrics@latest
+      - name: Generate GitHub Metrics
+        uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          commits_authoring: TheKingTermux, 50316075+TheKingTermux@users.noreply.github.com
-          committer_message: "Otomatis: Update github-metrics.svg"
-          
-          # Langsung simpan ke folder picture tanpa perlu dipindah-pindah manual
+          output_action: none
           filename: picture/github-metrics.svg
+
+          commits_authoring: TheKingTermux, 50316075+TheKingTermux@users.noreply.github.com
 
           # Options
           user: TheKingTermux
@@ -68,3 +71,16 @@ jobs:
           retries_delay: 300
           retries_output_action: 5
           retries_delay_output_action: 120
+
+      - name: Copy generated metrics to repository
+        run: |
+          mkdir -p picture
+          cp /metrics_renders/picture/github-metrics.svg picture/github-metrics.svg
+
+      - name: Commit and Push changes
+        uses: EndBug/add-and-commit@v11.0.0
+        with:
+          author_name: TheKingTermux
+          author_email: 50316075+TheKingTermux@users.noreply.github.com
+          message: "Otomatis: Update github-metrics.svg"
+          add: "picture/github-metrics.svg"
