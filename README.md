@@ -128,9 +128,9 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 <!-- START_SECTION:daily_quote -->
 <div align="center">
 
-> There are only two kinds of languages: the ones people complain about and the ones nobody uses.
+> The best programs are written so that computing machines can perform them quickly and so that human beings can understand them clearly.
 
-<b>— Bjarne Stroustrup</b>
+<b>— Donald Knuth</b>
 
 </div>
 <!-- END_SECTION:daily_quote -->
