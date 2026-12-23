@@ -128,9 +128,9 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 <!-- START_SECTION:daily_quote -->
 <div align="center">
 
-> Talk is cheap. Show me the code.
+> Testing shows the presence, not the absence of bugs.
 
-<b>— Linus Torvalds</b>
+<b>— Edsger W. Dijkstra</b>
 
 </div>
 <!-- END_SECTION:daily_quote -->
