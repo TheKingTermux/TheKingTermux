@@ -154,27 +154,27 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 
 ### 🌦️ Weather in Me
 ##### (Updated approximately every less than 1 to more than 5 hours)*
-##### 🟢 Latest: Senin, 28 Desember 2026 06:32:59  
-##### 🟡 Previous: Senin, 28 Desember 2026 02:56:26  
-##### ⏱️ Update Gap: 3 Jam 36 Menit 33 Detik lalu<br><br>
+##### 🟢 Latest: Senin, 28 Desember 2026 10:20:44  
+##### 🟡 Previous: Senin, 28 Desember 2026 06:32:59  
+##### ⏱️ Update Gap: 3 Jam 47 Menit 45 Detik lalu<br><br>
 
 *It's up to Github Cron Job and Open Meteo API's calls to take, and its wild ngl. Sometimes Open Meteo give error 443, sometimes no Github Cron Job available 💀
 
 ━━━━━━━━━━━━━━━━━━
 ### 📍 Current
 
-**🌍 Unknown**
+**⛈️ Thunderstorm (awas kilat!)**
 
-🌡️ Temperature: 23.2°C  (🌤️ Cool (adem, cocok buat rebahan produktif))<br>
-🌡 Feels Like: 27.8°C (😌 Nyaman kayak kipas angin malam)<br>
-🌧 Chance of Rain: 59% (🌤️ Bisa hujan bisa tidak (cuaca mode indecisive))<br>
-💨 Wind Speed: 3.5 km/h  (🍃 Calm (diam total, kayak WiFi pas ujian 😐))<br>
+🌡️ Temperature: 27.3°C  (😌 Warm (enak sih, manusiawi banget))<br>
+🌡 Feels Like: 32.2°C (🌞 Panas santai tapi mulai lengket)<br>
+🌧 Chance of Rain: 15% (☀️ Santai, langit lagi baik hati)<br>
+💨 Wind Speed: 8.3 km/h  (🍃 Light Wind (cuma lewat doang, gak niat))<br>
 
 ━━━━━━━━━━━━━━━━━━
 
 ### ⏳ Forecast (Next 5 Hours)
 
-🕖 07:00<br>🌍 Unknown<br>🌡️ 24.1°C • 🌧️ 55% • 💨 3.2 km/h<br><br>🕗 08:00<br>🌦️ Light Drizzle<br>🌡️ 25.2°C • 🌧️ 43% • 💨 4.2 km/h<br><br>🕘 09:00<br>☁️ Overcast<br>🌡️ 26.1°C • 🌧️ 31% • 💨 5.8 km/h<br><br>🕙 10:00<br>🌦️ Light Drizzle<br>🌡️ 27.9°C • 🌧️ 27% • 💨 6.0 km/h<br><br>🕚 11:00<br>🌦️ Rain Showers<br>🌡️ 26.8°C • 🌧️ 38% • 💨 6.5 km/h<br><br>
+🕚 11:00<br>⛈️ Thunderstorm (awas kilat!)<br>🌡️ 26.1°C • 🌧️ 32% • 💨 9.3 km/h<br><br>🕛 12:00<br>🌍 Unknown<br>🌡️ 25.4°C • 🌧️ 64% • 💨 3.4 km/h<br><br>🕐 13:00<br>🌦️ Rain Showers<br>🌡️ 24.7°C • 🌧️ 88% • 💨 4.9 km/h<br><br>🕑 14:00<br>🌍 Unknown<br>🌡️ 24.1°C • 🌧️ 97% • 💨 3.4 km/h<br><br>🕒 15:00<br>🌍 Unknown<br>🌡️ 24.2°C • 🌧️ 98% • 💨 3.6 km/h<br><br>
 
 ━━━━━━━━━━━━━━━━━━
 
@@ -183,7 +183,7 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 <details>
 <summary>🌤️ Lihat detail cuaca 3 hari ke depan</summary>
 
-<br>📅 <b>Senin</b><br><b>🌅 Dini Hari (00:00-03:59)</b><br>🌦️ Rain Showers<br>🌡️ 23°C • 🌡 Feels 27°C<br>🌧️ 97% • 💨 2 km/h<br><br><b>🌄 Subuh (04:00-07:59)</b><br>🌦️ Light Drizzle<br>🌡️ 23°C • 🌡 Feels 27°C<br>🌧️ 78% • 💨 3 km/h<br><br><b>🌤 Pagi (08:00-11:59)</b><br>🌦️ Light Drizzle<br>🌡️ 26°C • 🌡 Feels 31°C<br>🌧️ 43% • 💨 6 km/h<br><br><b>☀ Siang (12:00-15:59)</b><br>⛈️ Thunderstorm (awas kilat!)<br>🌡️ 26°C • 🌡 Feels 31°C<br>🌧️ 93% • 💨 6 km/h<br><br><b>🌇 Sore (16:00-19:59)</b><br>🌍 Unknown<br>🌡️ 24°C • 🌡 Feels 29°C<br>🌧️ 99% • 💨 3 km/h<br><br><b>🌙 Malam (20:00-23:59)</b><br>🌦️ Light Drizzle<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 80% • 💨 2 km/h<br><br><br>📅 <b>Selasa</b><br><b>🌅 Dini Hari (00:00-03:59)</b><br>🌦️ Light Drizzle<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 48% • 💨 2 km/h<br><br><b>🌄 Subuh (04:00-07:59)</b><br>☁️ Overcast<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 22% • 💨 2 km/h<br><br><b>🌤 Pagi (08:00-11:59)</b><br>☁️ Overcast<br>🌡️ 27°C • 🌡 Feels 32°C<br>🌧️ 26% • 💨 5 km/h<br><br><b>☀ Siang (12:00-15:59)</b><br>🌍 Unknown<br>🌡️ 26°C • 🌡 Feels 32°C<br>🌧️ 91% • 💨 6 km/h<br><br><b>🌇 Sore (16:00-19:59)</b><br>🌍 Unknown<br>🌡️ 24°C • 🌡 Feels 30°C<br>🌧️ 98% • 💨 2 km/h<br><br><b>🌙 Malam (20:00-23:59)</b><br>🌦️ Light Drizzle<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 73% • 💨 4 km/h<br><br><br>📅 <b>Rabu</b><br><b>🌅 Dini Hari (00:00-03:59)</b><br>☁️ Overcast<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 63% • 💨 3 km/h<br><br><b>🌄 Subuh (04:00-07:59)</b><br>🌦️ Rain Showers<br>🌡️ 23°C • 🌡 Feels 27°C<br>🌧️ 41% • 💨 4 km/h<br><br><b>🌤 Pagi (08:00-11:59)</b><br>🌍 Unknown<br>🌡️ 27°C • 🌡 Feels 32°C<br>🌧️ 54% • 💨 4 km/h<br><br><b>☀ Siang (12:00-15:59)</b><br>⛈️ Thunderstorm (awas kilat!)<br>🌡️ 26°C • 🌡 Feels 32°C<br>🌧️ 83% • 💨 5 km/h<br><br><b>🌇 Sore (16:00-19:59)</b><br>⛈️ Thunderstorm (awas kilat!)<br>🌡️ 23°C • 🌡 Feels 29°C<br>🌧️ 91% • 💨 3 km/h<br><br><b>🌙 Malam (20:00-23:59)</b><br>🌍 Unknown<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 79% • 💨 4 km/h<br><br>
+<br>📅 <b>Senin</b><br><b>🌅 Dini Hari (00:00-03:59)</b><br>🌍 Unknown<br>🌡️ 22°C • 🌡 Feels 27°C<br>🌧️ 97% • 💨 4 km/h<br><br><b>🌄 Subuh (04:00-07:59)</b><br>🌍 Unknown<br>🌡️ 23°C • 🌡 Feels 27°C<br>🌧️ 94% • 💨 4 km/h<br><br><b>🌤 Pagi (08:00-11:59)</b><br>☁️ Overcast<br>🌡️ 27°C • 🌡 Feels 32°C<br>🌧️ 32% • 💨 7 km/h<br><br><b>☀ Siang (12:00-15:59)</b><br>🌍 Unknown<br>🌡️ 25°C • 🌡 Feels 30°C<br>🌧️ 98% • 💨 4 km/h<br><br><b>🌇 Sore (16:00-19:59)</b><br>🌍 Unknown<br>🌡️ 24°C • 🌡 Feels 29°C<br>🌧️ 98% • 💨 3 km/h<br><br><b>🌙 Malam (20:00-23:59)</b><br>🌍 Unknown<br>🌡️ 24°C • 🌡 Feels 28°C<br>🌧️ 77% • 💨 1 km/h<br><br><br>📅 <b>Selasa</b><br><b>🌅 Dini Hari (00:00-03:59)</b><br>☁️ Overcast<br>🌡️ 23°C • 🌡 Feels 27°C<br>🌧️ 41% • 💨 1 km/h<br><br><b>🌄 Subuh (04:00-07:59)</b><br>☁️ Overcast<br>🌡️ 23°C • 🌡 Feels 27°C<br>🌧️ 25% • 💨 2 km/h<br><br><b>🌤 Pagi (08:00-11:59)</b><br>☁️ Overcast<br>🌡️ 27°C • 🌡 Feels 32°C<br>🌧️ 38% • 💨 5 km/h<br><br><b>☀ Siang (12:00-15:59)</b><br>🌦️ Light Drizzle<br>🌡️ 27°C • 🌡 Feels 32°C<br>🌧️ 90% • 💨 6 km/h<br><br><b>🌇 Sore (16:00-19:59)</b><br>🌦️ Rain Showers<br>🌡️ 25°C • 🌡 Feels 30°C<br>🌧️ 90% • 💨 2 km/h<br><br><b>🌙 Malam (20:00-23:59)</b><br>🌦️ Rain Showers<br>🌡️ 24°C • 🌡 Feels 29°C<br>🌧️ 71% • 💨 2 km/h<br><br><br>📅 <b>Rabu</b><br><b>🌅 Dini Hari (00:00-03:59)</b><br>🌦️ Rain Showers<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 57% • 💨 2 km/h<br><br><b>🌄 Subuh (04:00-07:59)</b><br>🌍 Unknown<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 51% • 💨 2 km/h<br><br><b>🌤 Pagi (08:00-11:59)</b><br>🌦️ Light Drizzle<br>🌡️ 27°C • 🌡 Feels 32°C<br>🌧️ 61% • 💨 4 km/h<br><br><b>☀ Siang (12:00-15:59)</b><br>🌦️ Rain Showers<br>🌡️ 26°C • 🌡 Feels 32°C<br>🌧️ 96% • 💨 3 km/h<br><br><b>🌇 Sore (16:00-19:59)</b><br>⛈️ Thunderstorm (awas kilat!)<br>🌡️ 24°C • 🌡 Feels 29°C<br>🌧️ 99% • 💨 3 km/h<br><br><b>🌙 Malam (20:00-23:59)</b><br>🌧️ Moderate Rain<br>🌡️ 23°C • 🌡 Feels 28°C<br>🌧️ 80% • 💨 2 km/h<br><br>
 
 </details>
 
@@ -196,7 +196,7 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 
 <br>
 
-<b>🌄 Subuh (04:00-07:59)</b><br><br><b>🏙️ Jakarta</b><br>☁️ Overcast<br>🌡️ 25°C • 🌡 Feels 30°C<br>🌧️ 33% • 💨 8 km/h<br><br><b>⛰️ Bandung</b><br>☁️ Overcast<br>🌡️ 22°C • 🌡 Feels 24°C<br>🌧️ 4% • 💨 8 km/h<br><br><b>🏛️ Semarang</b><br>☁️ Overcast<br>🌡️ 26°C • 🌡 Feels 32°C<br>🌧️ 65% • 💨 3 km/h<br><br><b>🎓 Yogyakarta</b><br>🌍 Unknown<br>🌡️ 24°C • 🌡 Feels 30°C<br>🌧️ 73% • 💨 4 km/h<br><br><b>🌊 Surabaya</b><br>☁️ Overcast<br>🌡️ 26°C • 🌡 Feels 32°C<br>🌧️ 71% • 💨 4 km/h<br><br><b>🌧️ Medan</b><br>☁️ Overcast<br>🌡️ 24°C • 🌡 Feels 29°C<br>🌧️ 29% • 💨 4 km/h<br><br><b>🚢 Palembang</b><br>🌍 Unknown<br>🌡️ 25°C • 🌡 Feels 30°C<br>🌧️ 80% • 💨 10 km/h<br><br><b>🛢️ Balikpapan</b><br>🌦️ Showers<br>🌡️ 25°C • 🌡 Feels 30°C<br>🌧️ 80% • 💨 7 km/h<br><br><b>🐟 Makassar</b><br>🌦️ Showers<br>🌡️ 26°C • 🌡 Feels 32°C<br>🌧️ 92% • 💨 6 km/h<br><br><b>🌴 Denpasar</b><br>☁️ Overcast<br>🌡️ 25°C • 🌡 Feels 30°C<br>🌧️ 94% • 💨 8 km/h<br><br>
+<b>🌤 Pagi (08:00-11:59)</b><br><br><b>🏙️ Jakarta</b><br>🌍 Unknown<br>🌡️ 29°C • 🌡 Feels 34°C<br>🌧️ 70% • 💨 10 km/h<br><br><b>⛰️ Bandung</b><br>☁️ Overcast<br>🌡️ 25°C • 🌡 Feels 28°C<br>🌧️ 48% • 💨 11 km/h<br><br><b>🏛️ Semarang</b><br>⛅ Cloudy<br>🌡️ 29°C • 🌡 Feels 35°C<br>🌧️ 39% • 💨 5 km/h<br><br><b>🎓 Yogyakarta</b><br>🌍 Unknown<br>🌡️ 28°C • 🌡 Feels 34°C<br>🌧️ 75% • 💨 9 km/h<br><br><b>🌊 Surabaya</b><br>☁️ Overcast<br>🌡️ 29°C • 🌡 Feels 35°C<br>🌧️ 38% • 💨 5 km/h<br><br><b>🌧️ Medan</b><br>☁️ Overcast<br>🌡️ 27°C • 🌡 Feels 33°C<br>🌧️ 43% • 💨 2 km/h<br><br><b>🚢 Palembang</b><br>🌍 Unknown<br>🌡️ 28°C • 🌡 Feels 32°C<br>🌧️ 32% • 💨 12 km/h<br><br><b>🛢️ Balikpapan</b><br>☁️ Overcast<br>🌡️ 30°C • 🌡 Feels 36°C<br>🌧️ 42% • 💨 3 km/h<br><br><b>🐟 Makassar</b><br>🌍 Unknown<br>🌡️ 28°C • 🌡 Feels 34°C<br>🌧️ 75% • 💨 9 km/h<br><br><b>🌴 Denpasar</b><br>🌍 Unknown<br>🌡️ 28°C • 🌡 Feels 35°C<br>🌧️ 73% • 💨 2 km/h<br><br>
 
 </details>
 
@@ -204,29 +204,29 @@ Finally i have bought a PSU, now my goal is saving for a GPU, for the Case, Gami
 
 ### 🌍 Environment
 
-☁️ Cloud Cover: 91%  
-🌡 Pressure: 1013.7 hPa (⚖️ Normal (aman terkendali))<br>
-☔ Precipitation: 0.13 mm  (🌦️ Light Rain (gerimis santai, romantis dikit 😌))<br>
+☁️ Cloud Cover: 100%  
+🌡 Pressure: 1013.8 hPa (⚖️ Normal (aman terkendali))<br>
+☔ Precipitation: 1.93 mm  (🌦️ Light Rain (gerimis santai, romantis dikit 😌))<br>
 🌧️ Rain Hours: 22.0 h
 
-💧 Humidity: 94% (💦 Lembab brutal (baju kering aja bisa terasa basah 😭))<br>
-🌱 Soil Temp: 23.1°C
+💧 Humidity: 81% (🥵 Sangat lembab (gerahnya nempel di badan))<br>
+🌱 Soil Temp: 27.4°C
 
-😷 Air Quality Index: 71 (🙂 Sedang (masih oke tapi jangan sok bersih))<br>
-🌫️ PM2.5: 23.3<br>
-🌫️ PM10: 23.4<br>
+😷 Air Quality Index: 72 (🙂 Sedang (masih oke tapi jangan sok bersih))<br>
+🌫️ PM2.5: 22.9<br>
+🌫️ PM10: 23.2<br>
 
-💨 Wind Gust: 11.5 km/h (😴 Tenang, angin lagi cuti)<br>
-🧭 Wind Direction: 242° (Barat Daya)<br>
-☀️ UV: 🟢 Safe UV (aman lah, kayak zona nyaman 😌)  
+💨 Wind Gust: 31.3 km/h (🍃 Lumayan nendang)<br>
+🧭 Wind Direction: 124° (Tenggara)<br>
+☀️ UV: ⚠️ High UV (panasnya mulai toxic dikit)  
 🌗 Time: 🌞 Day
 
 🌅 Sunrise: 05:13  
 🌇 Sunset: 17:48
 
-👀 Visibility: 5900.0 m  (Good (masih oke lah, gak blur-blur amat))<br>
-🔻 Min: 1820.0 m  
-🔺 Max: 23240.0 m
+👀 Visibility: 5320.0 m  (Good (masih oke lah, gak blur-blur amat))<br>
+🔻 Min: 560.0 m  
+🔺 Max: 30740.0 m
 
 </div>
 <!-- END_SECTION:weather -->
